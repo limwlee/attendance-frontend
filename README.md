@@ -19,7 +19,7 @@ npm install -g expo-cli
 ```bash
 git clone https://github.com/limwlee/attendance-frontend.git
 cd attendance-frontend
-compose install
+npm install
 ```
 
 ### 2.2 Start the App
